@@ -1,0 +1,29 @@
+{
+  "name": "react",
+  "version": "1.0.0",
+  "description": "This First Step to Learn React Js",
+  "keywords": [
+    "react-js"
+  ],
+  "homepage": "https://github.com/gusain08/React-Foundation#readme",
+  "bugs": {
+    "url": "https://github.com/gusain08/React-Foundation/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gusain08/React-Foundation.git"
+  },
+  "license": "ISC",
+  "author": "Surendra",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest "
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  }
+}
